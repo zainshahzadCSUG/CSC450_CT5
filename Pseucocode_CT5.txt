@@ -1,0 +1,26 @@
+START
+
+SET inputFile = "CSC450_CT5_mod5.txt"
+SET reverseFile = "CSC450-mod5-reverse.txt"
+
+OPEN inputFile in append mode
+
+ASK user to enter text
+GET user text
+
+WRITE user text to inputFile
+CLOSE inputFile
+
+OPEN inputFile in read mode
+READ all characters from inputFile
+CLOSE inputFile
+
+REVERSE all characters
+
+OPEN reverseFile in write mode
+WRITE reversed characters to reverseFile
+CLOSE reverseFile
+
+DISPLAY success message
+
+END
